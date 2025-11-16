@@ -1,0 +1,48 @@
+C:\Users\ismae\Downloads\VeterinariaPawsAndClaws\VeterinariaPawsAndClaws\bin\Release\VeterinariaPawsAndClaws.exe.config
+C:\Users\ismae\Downloads\VeterinariaPawsAndClaws\VeterinariaPawsAndClaws\bin\Release\VeterinariaPawsAndClaws.exe
+C:\Users\ismae\Downloads\VeterinariaPawsAndClaws\VeterinariaPawsAndClaws\bin\Release\VeterinariaPawsAndClaws.pdb
+C:\Users\ismae\Downloads\VeterinariaPawsAndClaws\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.csproj.AssemblyReference.cache
+C:\Users\ismae\Downloads\VeterinariaPawsAndClaws\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.csproj.SuggestedBindingRedirects.cache
+C:\Users\ismae\Downloads\VeterinariaPawsAndClaws\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.Form1.resources
+C:\Users\ismae\Downloads\VeterinariaPawsAndClaws\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.FormDescuento.resources
+C:\Users\ismae\Downloads\VeterinariaPawsAndClaws\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.FormDetalleVentas.resources
+C:\Users\ismae\Downloads\VeterinariaPawsAndClaws\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.FormHistorialVentas.resources
+C:\Users\ismae\Downloads\VeterinariaPawsAndClaws\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.FormListaClientes.resources
+C:\Users\ismae\Downloads\VeterinariaPawsAndClaws\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.Form11.resources
+C:\Users\ismae\Downloads\VeterinariaPawsAndClaws\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.Form2.resources
+C:\Users\ismae\Downloads\VeterinariaPawsAndClaws\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.Form3.resources
+C:\Users\ismae\Downloads\VeterinariaPawsAndClaws\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.Form4.resources
+C:\Users\ismae\Downloads\VeterinariaPawsAndClaws\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.FormHistoriaClinica.resources
+C:\Users\ismae\Downloads\VeterinariaPawsAndClaws\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.FormListaHistoriaClinica.resources
+C:\Users\ismae\Downloads\VeterinariaPawsAndClaws\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.FormVentas.resources
+C:\Users\ismae\Downloads\VeterinariaPawsAndClaws\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.FormNuevoCliente.resources
+C:\Users\ismae\Downloads\VeterinariaPawsAndClaws\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.Properties.Resources.resources
+C:\Users\ismae\Downloads\VeterinariaPawsAndClaws\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.FormServicio.resources
+C:\Users\ismae\Downloads\VeterinariaPawsAndClaws\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.csproj.GenerateResource.cache
+C:\Users\ismae\Downloads\VeterinariaPawsAndClaws\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.csproj.CoreCompileInputs.cache
+C:\Users\ismae\Downloads\VeterinariaPawsAndClaws\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.exe
+C:\Users\ismae\Downloads\VeterinariaPawsAndClaws\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.pdb
+C:\Users\ismae\Downloads\VETERIANARIA SARA VET FINALIZADO-ALGORITMO PROGRAMACION\VeterinariaPawsAndClaws\bin\Release\VeterinariaPawsAndClaws.exe.config
+C:\Users\ismae\Downloads\VETERIANARIA SARA VET FINALIZADO-ALGORITMO PROGRAMACION\VeterinariaPawsAndClaws\bin\Release\VeterinariaPawsAndClaws.exe
+C:\Users\ismae\Downloads\VETERIANARIA SARA VET FINALIZADO-ALGORITMO PROGRAMACION\VeterinariaPawsAndClaws\bin\Release\VeterinariaPawsAndClaws.pdb
+C:\Users\ismae\Downloads\VETERIANARIA SARA VET FINALIZADO-ALGORITMO PROGRAMACION\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.csproj.AssemblyReference.cache
+C:\Users\ismae\Downloads\VETERIANARIA SARA VET FINALIZADO-ALGORITMO PROGRAMACION\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.csproj.SuggestedBindingRedirects.cache
+C:\Users\ismae\Downloads\VETERIANARIA SARA VET FINALIZADO-ALGORITMO PROGRAMACION\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.Form1.resources
+C:\Users\ismae\Downloads\VETERIANARIA SARA VET FINALIZADO-ALGORITMO PROGRAMACION\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.FormDescuento.resources
+C:\Users\ismae\Downloads\VETERIANARIA SARA VET FINALIZADO-ALGORITMO PROGRAMACION\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.FormDetalleVentas.resources
+C:\Users\ismae\Downloads\VETERIANARIA SARA VET FINALIZADO-ALGORITMO PROGRAMACION\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.FormHistorialVentas.resources
+C:\Users\ismae\Downloads\VETERIANARIA SARA VET FINALIZADO-ALGORITMO PROGRAMACION\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.FormListaClientes.resources
+C:\Users\ismae\Downloads\VETERIANARIA SARA VET FINALIZADO-ALGORITMO PROGRAMACION\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.Form11.resources
+C:\Users\ismae\Downloads\VETERIANARIA SARA VET FINALIZADO-ALGORITMO PROGRAMACION\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.Form2.resources
+C:\Users\ismae\Downloads\VETERIANARIA SARA VET FINALIZADO-ALGORITMO PROGRAMACION\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.Form3.resources
+C:\Users\ismae\Downloads\VETERIANARIA SARA VET FINALIZADO-ALGORITMO PROGRAMACION\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.Form4.resources
+C:\Users\ismae\Downloads\VETERIANARIA SARA VET FINALIZADO-ALGORITMO PROGRAMACION\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.FormHistoriaClinica.resources
+C:\Users\ismae\Downloads\VETERIANARIA SARA VET FINALIZADO-ALGORITMO PROGRAMACION\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.FormListaHistoriaClinica.resources
+C:\Users\ismae\Downloads\VETERIANARIA SARA VET FINALIZADO-ALGORITMO PROGRAMACION\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.FormVentas.resources
+C:\Users\ismae\Downloads\VETERIANARIA SARA VET FINALIZADO-ALGORITMO PROGRAMACION\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.FormNuevoCliente.resources
+C:\Users\ismae\Downloads\VETERIANARIA SARA VET FINALIZADO-ALGORITMO PROGRAMACION\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.Properties.Resources.resources
+C:\Users\ismae\Downloads\VETERIANARIA SARA VET FINALIZADO-ALGORITMO PROGRAMACION\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.FormServicio.resources
+C:\Users\ismae\Downloads\VETERIANARIA SARA VET FINALIZADO-ALGORITMO PROGRAMACION\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.csproj.GenerateResource.cache
+C:\Users\ismae\Downloads\VETERIANARIA SARA VET FINALIZADO-ALGORITMO PROGRAMACION\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.csproj.CoreCompileInputs.cache
+C:\Users\ismae\Downloads\VETERIANARIA SARA VET FINALIZADO-ALGORITMO PROGRAMACION\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.exe
+C:\Users\ismae\Downloads\VETERIANARIA SARA VET FINALIZADO-ALGORITMO PROGRAMACION\VeterinariaPawsAndClaws\obj\Release\VeterinariaPawsAndClaws.pdb

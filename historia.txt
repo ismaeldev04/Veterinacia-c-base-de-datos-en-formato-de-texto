@@ -1,0 +1,1 @@
+1;4;Coco;Perro;Pitbull;3;Macho;12;C:\Users\Lucas\Downloads\VeterinariaPawsAndClawsFINALIZADO\VeterinariaPawsAndClaws\imagenes\ico mascota.png;Viene por peluqueria;2/7/2023 12:17:06;0;Archivado
